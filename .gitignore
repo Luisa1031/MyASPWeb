@@ -1,0 +1,39 @@
+# Archivos binarios y temporales
+bin/
+obj/
+.vs/
+*.user
+*.db
+*.mdf
+*.ldf
+
+# Configuración de entorno
+.env
+
+# Archivos de logs y caché
+*.log
+*.cache
+
+# Publicaciones
+publish/
+wwwroot/lib/
+
+# Archivos del sistema operativo
+Thumbs.db
+Desktop.ini
+
+# Archivos de usuario de Visual Studio
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Configuración de Rider / VS Code
+.idea/
+.vscode/
+
+# Archivos de migración temporal
+Migrations/
+
+# Configuración de respaldo
+*.bak
+*.tmp
